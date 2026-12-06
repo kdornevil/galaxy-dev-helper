@@ -2,11 +2,24 @@
 <vector xmlns:android="http://schemas.android.com/apk/res/android"
     android:width="108dp" android:height="108dp"
     android:viewportWidth="108" android:viewportHeight="108">
-    <path android:pathData="M42,24 H66 Q74,24 74,32 V76 Q74,84 66,84 H42 Q34,84 34,76 V32 Q34,24 42,24 Z"
-        android:strokeColor="#E2FAF4" android:strokeWidth="4" />
-    <path android:pathData="M44,44 L52,52 L44,60 M57,60 H65"
-        android:strokeColor="#8FE3C9" android:strokeWidth="4"
-        android:strokeLineCap="round" android:strokeLineJoin="round" />
-    <path android:pathData="M50,74 H58" android:strokeColor="#E2FAF4"
-        android:strokeWidth="3" android:strokeLineCap="round" />
+    <!-- Center the reference artwork and size it for the launcher mask. -->
+    <group
+        android:scaleX="0.06775" android:scaleY="0.06775"
+        android:translateX="11.52" android:translateY="11.52">
+        <path android:name="phone" android:fillColor="#FAF3D1"
+            android:pathData="M285,460 H390 A45,45 0,0 1,435 505 V574
+                Q418,578 406,590 V516 H270 V749 H406 V695
+                Q418,706 435,710 V759 A45,45 0,0 1,390 804 H285
+                A45,45 0,0 1,240 759 V505 A45,45 0,0 1,285 460 Z" />
+        <path android:name="laptop" android:fillColor="#FAF3D1"
+            android:pathData="M610,475 H924 A49,49 0,0 1,973 524 V741 H987
+                A30,30 0,0 1,987 801 H543 A30,30 0,0 1,543 741 H561 V703
+                Q584,699 600,680 V723 H934 V515 H600 V601
+                Q584,582 561,578 V524 A49,49 0,0 1,610 475 Z" />
+        <path android:name="link" android:fillColor="#6674FC"
+            android:pathData="M447,589 H485 Q490,589 490,594 V617 Q490,622 485,622 H447
+                A18.5,18.5 0,0 0,447 659 H550 A18.5,18.5 0,0 0,550 622 H519
+                Q514,622 514,617 V594 Q514,589 519,589 H550
+                A51.5,51.5 0,0 1,550 692 H447 A51.5,51.5 0,0 1,447 589 Z" />
+    </group>
 </vector>
